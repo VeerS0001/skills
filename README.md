@@ -6,12 +6,6 @@ Each skill focuses on a specific area and provides practical workflows, technica
 
 ## Skill Library
 
-### Skill 01 — Data Science Problem Solver
-
-Helps turn a business problem into a clear, data-driven solution plan. It guides Claude to understand the objective, assess data readiness, compare possible approaches, identify risks, and plan how success should be measured.
-
-[Open Data Science Problem Solver](./Data%20Science%20Problem%20Solver/)
-
 ### Planned Skills
 
 The following folders are ready for their individual skill development. A folder currently contains a short README describing its purpose; it does not mean the skill is already complete or ready to upload to Claude.
