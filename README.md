@@ -1,8 +1,8 @@
 # Data Science & AI Skill Library
 
-A growing collection of practical Claude Skills for Data Science, Machine Learning, Artificial Intelligence, and business problem-solving.
+A collection of specialized Claude Skills for solving real-world problems in Data Science, Machine Learning, Artificial Intelligence, and business analytics.
 
-The goal is to build a set of focused skills that help with real-world analytical work, from understanding a business problem to developing, evaluating, and deploying data and AI solutions.
+Each skill focuses on a specific area and provides practical workflows, technical guidance, and reusable resources. Together, they support the full problem-solving process — from understanding a business challenge and exploring data to building, evaluating, and applying reliable AI and machine learning solutions.
 
 ## Skill Library
 
