@@ -2,9 +2,9 @@
 
 A growing collection of practical Claude Skills for Data Science, Machine Learning, Artificial Intelligence, and business problem-solving.
 
-Each skill is organized in its own folder with its instructions, references, examples, and supporting documentation.
+The goal is to build a set of focused skills that help with real-world analytical work, from understanding a business problem to developing, evaluating, and deploying data and AI solutions.
 
-## Skills
+## Skill Library
 
 ### Skill 01 — Data Science Problem Solver
 
@@ -12,36 +12,61 @@ Helps turn a business problem into a clear, data-driven solution plan. It guides
 
 [Open Data Science Problem Solver](./Data%20Science%20Problem%20Solver/)
 
-## Planned skill library
+### Planned Skills
 
-The collection is planned to cover:
+The following folders are ready for their individual skill development. A folder currently contains a short README describing its purpose; it does not mean the skill is already complete or ready to upload to Claude.
 
-1. Data Science Problem Solver
-2. Advanced EDA & Data Profiling
-3. Statistical Analysis & Experimentation
-4. Feature Engineering & Selection
-5. Advanced Machine Learning Engineer
-6. Credit Risk & Financial Modelling
-7. Model Evaluation & Validation
-8. Generative AI & LLM Engineer
-9. Agentic AI Systems Architect
-10. MLOps & Data Engineering
-11. Business Problem Solving & AI Consulting
-12. Technical Documentation & Research Analyst
+2. [Advanced EDA & Data Profiling](./Advanced%20EDA%20%26%20Data%20Profiling/)
+3. [Statistical Analysis & Experimentation](./Statistical%20Analysis%20%26%20Experimentation/)
+4. [Feature Engineering & Selection](./Feature%20Engineering%20%26%20Selection/)
+5. [Advanced Machine Learning Engineer](./Advanced%20Machine%20Learning%20Engineer/)
+6. [Credit Risk & Financial Modelling](./Credit%20Risk%20%26%20Financial%20Modelling/)
+7. [Model Evaluation & Validation](./Model%20Evaluation%20%26%20Validation/)
+8. [Generative AI & LLM Engineer](./Generative%20AI%20%26%20LLM%20Engineer/)
+9. [Agentic AI Systems Architect](./Agentic%20AI%20Systems%20Architect/)
+10. [MLOps & Data Engineering](./MLOps%20%26%20Data%20Engineering/)
+11. [Business Problem Solving & AI Consulting](./Business%20Problem%20Solving%20%26%20AI%20Consulting/)
+12. [Technical Documentation & Research Analyst](./Technical%20Documentation%20%26%20Research%20Analyst/)
 
-The skills will be added one at a time, reviewed, and tested before the next skill is started.
+## How the Library Is Organized
 
-## Repository structure
+Each skill has its own folder. As a skill is developed, its folder will contain the main `SKILL.md` file and any supporting references, examples, templates, and tests.
+
+Typical structure:
 
 ```text
 skills/
 ├── README.md
-└── Data Science Problem Solver/
+├── Data Science Problem Solver/
+│   └── README.md
+├── Advanced EDA & Data Profiling/
+│   └── README.md
+├── Statistical Analysis & Experimentation/
+│   └── README.md
+├── Feature Engineering & Selection/
+│   └── README.md
+├── Advanced Machine Learning Engineer/
+│   └── README.md
+├── Credit Risk & Financial Modelling/
+│   └── README.md
+├── Model Evaluation & Validation/
+│   └── README.md
+├── Generative AI & LLM Engineer/
+│   └── README.md
+├── Agentic AI Systems Architect/
+│   └── README.md
+├── MLOps & Data Engineering/
+│   └── README.md
+├── Business Problem Solving & AI Consulting/
+│   └── README.md
+└── Technical Documentation & Research Analyst/
     └── README.md
 ```
 
-As each skill is added, its folder will contain the corresponding `SKILL.md` and any supporting resources.
+## Development Approach
+
+Skills will be developed one at a time. Each skill will be designed, reviewed, tested, and packaged before moving to the next one.
 
 ## Important
 
-These skills are decision-support tools. Always check their recommendations against your actual data, business context, security requirements, and applicable policies. Never upload confidential information, customer records, credentials, or API keys to public repositories.
+These skills are decision-support tools. Always check their recommendations against your actual data, business context, security requirements, and applicable policies. Never upload confidential information, customer records, credentials, or API keys to a public repository.
