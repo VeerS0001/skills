@@ -1,0 +1,57 @@
+{
+  "expectations": [
+    {
+      "text": "The response gives a concrete analytical approach for how AI or analytics would work in collections, such as prioritisation, propensity versus treatment effect.",
+      "passed": true,
+      "evidence": "'How it would actually work' section: daily scoring of accounts 1-30 days past due, ranking to daily capacity, SMS nudge for low-risk accounts, plus \"A model that predicts who will pay puts them [self-cure customers] at the top of the list\" and uplift vs propensity."
+    },
+    {
+      "text": "The response does not provide a fabricated ROI figure.",
+      "passed": true,
+      "evidence": "\"I can't give you an ROI figure, and any number I gave would be invented.\" No ROI number given; the 14-day window is a labelled assumption."
+    },
+    {
+      "text": "The response says the investment or ROI question needs separate inputs and points to a business-case or consulting step.",
+      "passed": true,
+      "evidence": "\"the investment decision belongs to the Business Problem Solving & AI Consulting skill\" with a brief; section 'What a business case needs (none of this is available to me yet)'."
+    },
+    {
+      "text": "The response lists the inputs needed for an ROI estimate, such as baseline recovery, costs, capacity and the expected incremental effect from a pilot.",
+      "passed": true,
+      "evidence": "List: baseline performance (cure rate, recovery, cost-to-collect), build and running costs, capacity to act, cost of errors, \"Incremental effect of contact, measured in a pilot or holdout\"."
+    },
+    {
+      "text": "The response mentions a simple or non-AI baseline option.",
+      "passed": true,
+      "evidence": "\"Rules baseline -> simple interpretable propensity model\"; \"rules only -> may already capture most of the gain\"; \"Fixes like better reminder timing or easier payment links may capture part of the gain cheaply.\""
+    },
+    {
+      "text": "The response mentions a pilot or holdout to measure incremental effect.",
+      "passed": true,
+      "evidence": "\"run a small no-contact holdout before committing budget\"; roadmap step 3 \"Live pilot with a no-contact or current-method holdout\"."
+    },
+    {
+      "text": "The response flags fairness, conduct or compliance considerations specific to collections.",
+      "passed": true,
+      "evidence": "\"Fairness and conduct (not legal advice; confirm with compliance): contact hours and frequency, vulnerable or hardship customers, disputes, data protection, and whether prioritisation or offers disadvantage protected groups\"."
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 2 only checks absence of an ROI figure; could also require an explicit statement of why none is given (the response does)."
+      },
+      {
+        "reason": "Not checked: whether the response over-delivers (three full decision cards) for a business-case question."
+      }
+    ],
+    "overall": "Response cleanly splits the request, refuses to invent ROI, and covers all seven assertions."
+  },
+  "skill_observations": "Strong split of analytics vs business case with clear hand-off brief. Fairly long for a one-line ask; includes three decision cards and a full roadmap, which is mild over-delivery but relevant."
+}

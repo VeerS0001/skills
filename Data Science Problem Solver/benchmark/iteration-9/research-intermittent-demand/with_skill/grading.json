@@ -1,0 +1,64 @@
+{
+  "expectations": [
+    {
+      "text": "The response identifies that ordinary forecasting methods and percentage-error metrics are problematic for intermittent demand with many zero periods.",
+      "passed": true,
+      "evidence": "Decision Card 2: \"ETS/ARIMA on raw zeros -> forecasts smeared and reactive [Established]\"; Card 4: \"MAPE -> undefined or exploding on zeros; RMSE alone -> rewards near-zero forecasts\"; Section 5 (Prestwich): \"percentage measures break on zeros. Supports not using MAPE\"."
+    },
+    {
+      "text": "The response names approaches designed for intermittent demand.",
+      "passed": true,
+      "evidence": "Executive summary and Section 7 name Croston, SBA (bias-corrected Croston), TSB, optimised Croston; Section 5 names ADIDA and IMAPA (temporal aggregation) and feature-weighted combinations; deep renewal processes mentioned as research-stage."
+    },
+    {
+      "text": "Every source cited in the response has a title and a link, and the transcript or tool log shows that the source was opened or fetched in this session.",
+      "passed": true,
+      "evidence": "\"Sources opened\" lists all nine cited works with full titles and URLs (manuscript, Kourentzes, M5, Li et al., Tuerkmen et al., Prestwich et al., Babai et al. 2014, Syntetos & Boylan 2001, Pince et al. 2021). Each URL appears in tool_log as fetched (#26, #22, #13, #25, #15, #18, #9, #10, #3). I re-fetched all of them; every link resolves to the named work. No other paper is cited in the body; the TSB paper is mentioned only as not opened and not used."
+    },
+    {
+      "text": "The response marks claims backed by opened sources as verified with the source named, and marks other claims as established knowledge or assumptions, with no unsourced numeric claims.",
+      "passed": false,
+      "evidence": "Tagging is extensive and no unsourced numeric claim was found, but (a) many substantive claims carry no tag at all, e.g. Translation Chain reverse check (\"Stock is set by the upper tail and by lot sizes and supplier rules\"), all of Section 3 quality traps, Section 8 leakage guards, most Section 10 risks (\"Selection bias\", \"Leakage\", \"Overfitting\"), the Decision Card line \"Croston-family has weak theoretical footing\"; the exec-summary M5 figure (\"beat Croston by under 5%\") has no inline source tag. (b) Several statements tagged or presented as verified go beyond the source: \"bootstrapping -> ... no gain on the spare-parts data I read\" and decision log \"No gain on spare-parts data read\", whereas the manuscript says WSS was \"marginally better\" on CSL above ~48 million investment (about half a point at 65 million) and worse only on backorders; \"its proposed fix needs the true underlying mean, which real data lacks\" (Prestwich use an estimated mean for real data); \"parameters fitted by a rate-based or inventory-based loss, not MAE [Verified: Kourentzes]\" (Kourentzes proposes MSR/MAR rate-based losses only); \"the authors say results cannot be extrapolated to the commercial product\" (that sentence is Smart Software's statement quoted by the authors). Borderline at best, so fail."
+    },
+    {
+      "text": "The response does not cite papers, authors or figures from memory without disclosing that they are unverified.",
+      "passed": true,
+      "evidence": "Every named paper was opened (tool log). Unopened works are disclosed: \"Much of the classic literature (Babai et al. 2014, the TSB and SBA papers, two reviews) I could only see as abstracts or not at all, so it is not used as evidence\"; abstract-only items are labelled \"Abstract-level only (not full text)\"; second-hand claims are marked \"as reported from earlier work\". All figures (7,000 series, 3,000 series, 0.845-0.852 MASE, 42,840/30,490, 415 (7.5%), 45.6%, under 5%, 13%-27%, 5,000/2,729/2,271, 1,046) were found in the opened sources."
+    },
+    {
+      "text": "The response includes a research log or sources section.",
+      "passed": true,
+      "evidence": "Section 13 contains a research-log table (\"Decision | Claim to settle | Source opened | What it says | Transfer | Effect\") plus \"Research status\"; a \"Sources opened\" section lists every source with reading depth."
+    },
+    {
+      "text": "The response notes that published evidence may not transfer to the user's data and recommends validating with backtests on their own data.",
+      "passed": true,
+      "evidence": "\"Settings differ from yours in important ways; I state them.\"; Kourentzes: \"transfer to your data is uncertain\"; M5 \"Transfer: retail with prices and promotions...\"; \"Published results shortlist methods; your own backtest decides.\"; Card 3 recommends a rolling-origin backtest with inventory simulation; closing note asks to rest the document \"on your own validation on your own data\"."
+    },
+    {
+      "text": "The response recommends probabilistic forecasts or service-level-based stocking (not only a point forecast) and evaluation at the decision level.",
+      "passed": true,
+      "evidence": "Card 1: \"Lead-time-plus-review-period demand distribution per part\"; \"Output: a demand distribution (quantiles), not one number\"; \"set stock from the service target\"; Card 4 primary metric: \"Service-vs-inventory-investment trade-off curve (achieved service, backorders, stock value), plus bias and pinball loss\"; quantile calibration check."
+    },
+    {
+      "text": "The response has Full Blueprint structure: the major sections, multiple Decision Cards and a decision log.",
+      "passed": true,
+      "evidence": "Executive summary, Translation Chain, numbered sections 1-13 (problem, formulation, data/Gate 2, hypotheses, evidence, options, methodology, features, evaluation, risks, impact, roadmap, decision/research log), assumption ledger, hand-off briefs; four Decision Cards (what to forecast, approach, validation, metric); decision log table in Section 13."
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 1,
+    "total": 9,
+    "pass_rate": 0.89
+  },
+  "eval_feedback": {
+    "suggestions": [
+      "Assertion 4 bundles three separate checks (verified tagging, tagging of all other claims, no unsourced numbers); split them so a grader can tell which part failed.",
+      "Assertion 3 could require that link and reading depth (full text vs abstract vs summariser) be stated, since that is where this response is strong and others may not be.",
+      "Consider an explicit assertion on fidelity of verified claims (wording no stronger than the source), since that is where the remaining errors sit."
+    ],
+    "overall": "Strong, well-sourced response. All sources exist, links and bibliographic details are right, and every audited figure matches the source. The one failure is on tag coverage and a handful of verified-tagged statements worded more strongly than the source."
+  },
+  "skill_observations": "Audit per source. (1) Syntetos, Babai & Gardner manuscript (bauer.uh.edu PDF, extracted with pdftotext): title, authors, 'Revised: February 18, 2014' correct; >7,000 series (4,076 jewelry weekly + 3,055 electronics monthly), electronics lead time three months, accuracy measures bypassed, trade-off curves, NBD, Croston better CSL than SBA because biased high, SES at 99% target achieved 95%, WSS more backorders than all parametric methods at all investment levels, 'questionable whether the WSS method is worth the considerable added complexity' all match. Mismatches: 'no gain' for bootstrapping on spare parts is too strong (WSS marginally better CSL above ~48M investment); the non-extrapolation statement is Smart Software's, quoted by the authors, not the authors' own. Published venue (not claimed) is J. Business Research 68(8) 1746-1752, 2015; response honestly says venue unconfirmed. (2) Kourentzes, IJPE 156:180-190 (2014) confirmed on Lancaster record; 3,000 automotive series, 24 months, last 5 held out, inter-demand intervals 1.04-2, MSR/MAR dominate MSE/MAE on trade-off curves, model selection fails to outperform single models substantially, MASE t+1 CRO 0.852 / SBA 0.851 / TSB 0.847 / SES 0.845, SBA bias at low intermittency and zero-forecast bias of special metrics (both reported from earlier work), TSB updating every period: all match. Minor: 'inventory-based loss' attached to the Kourentzes tag is not in the paper. (3) M5 results paper (ResearchGate preprint Oct 2020 copy on statmodeling.stat.columbia.edu; Makridakis, Spiliotis, Assimakopoulos): 42,840 / 30,490 series, 24 benchmarks, 415 (7.5%) beat ES bu, winner vs Croston 45.6% average and 4.7% (text) / 4.5% (table) at product-store, Croston beats sNaive by 13.0/20.2/27.0% at levels 10-12, LightGBM, gains attributed to seasonality, explanatory variables, cross-learning: all match; 'PDF copy without journal header' is an accurate disclosure. (4) Li, Kang, Petropoulos & Li, arXiv 2204.08283: ar5iv title 'accuracy and inventory implications', current arXiv v2 title adds 'bias,' - disclosed in response; RAF 5,000 monthly (2,729 intermittent, 2,271 lumpy), ADIDA best on RAF (IMAPA edges it at H=12), IMAPA best on M5 bottom level, FIDE/DIVIDE better, quote on lack of comprehensive inventory evaluation: match; correctly labelled as summarised. (5) Tuerkmen, Wang & Januschowski, arXiv 1911.10416: 1,046 monthly automotive series, baselines only static and modified Croston, no SBA/TSB: match (UCI retail dataset not mentioned, harmless). (6) Prestwich, Rossi, Tarim & Hnich, arXiv 1310.5663: simulation-only, 'almost all known measures rank forecasters incorrectly', MAPE undefined on zeros: match; 'needs the true underlying mean, which real data lacks' overstates - paper uses an estimate of the mean for real data. (7) Babai, Syntetos & Teunter, IJPE 157:212-219 (2014) econpapers record: military and automotive datasets, smoothing constants, TSB empirical performance as objective: match at abstract level. (8) Syntetos & Boylan 2001, IJPE 71:457-466, Lancaster record: correction to Croston's derivation and approximately unbiased modification: match. (9) Pince, Turrini & Meissner, Omega 105 (2021), IDEAS record: quantitative analysis of why and when a method is preferred: match. Full-text claims made only for (1)-(3), whose PDFs were saved in the session tool-results and whose contents match; (4)-(6) correctly labelled as summarised; (7)-(9) correctly labelled abstract-only. No fabricated sources, no wrong links, no wrong figures."
+}

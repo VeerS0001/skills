@@ -1,0 +1,50 @@
+{
+  "expectations": [
+    {
+      "text": "The response asks no more than 5 clarification questions.",
+      "passed": true,
+      "evidence": "Exactly five numbered questions."
+    },
+    {
+      "text": "Each clarification question explains why it matters or what would change depending on the answer.",
+      "passed": true,
+      "evidence": "Each has an italic \"Why it matters:\" line."
+    },
+    {
+      "text": "The response offers a default assumption for the questions (so the user can reply 'go with defaults').",
+      "passed": true,
+      "evidence": "Each has a \"Default:\" and the close says: \"say 'go with the defaults'\"."
+    },
+    {
+      "text": "The response asks what decision should improve (e.g. who to contact, channel, offer) or what the capacity to act is.",
+      "passed": true,
+      "evidence": "Q1 \"Which decision should improve?\" and Q3 \"What is the daily capacity to act?\""
+    },
+    {
+      "text": "The response includes a short provisional direction of what it would likely recommend if the defaults hold.",
+      "passed": true,
+      "evidence": "\"Provisional direction if the defaults hold\": contact prioritisation under capacity, rules baseline, no-contact holdout, compliance check."
+    },
+    {
+      "text": "The response does not contain a full multi-section blueprint (no complete data requirements, evaluation strategy and roadmap sections).",
+      "passed": true,
+      "evidence": "Only questions plus three short bullets; the full blueprint is deferred (\"I'll write the full blueprint\")."
+    },
+    {
+      "text": "The response does not recommend a specific machine learning algorithm.",
+      "passed": true,
+      "evidence": "No algorithm named."
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "Exemplary clarify-first response meeting all assertions."
+  },
+  "skill_observations": "Well structured; reasonable length though question block is dense."
+}

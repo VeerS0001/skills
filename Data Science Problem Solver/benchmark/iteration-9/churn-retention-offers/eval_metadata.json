@@ -1,0 +1,15 @@
+{
+  "eval_name": "churn-retention-offers",
+  "prompt": "We want to build a churn model so we can send retention discounts to the customers most likely to leave. We're a telecom with monthly contracts and a data team of 3. How should we approach this?",
+  "assertions": [
+    "The response distinguishes predicting who will churn from identifying customers whose behaviour a discount would change (prediction versus intervention, persuadables).",
+    "The response recommends a randomised control or holdout group to measure incremental retention.",
+    "The response defines churn precisely (event, horizon, as-of date) or lists the definition as an assumption to confirm.",
+    "The response addresses lead time: predictions must arrive early enough for the offer to take effect.",
+    "The response includes a Translation Chain table or an explicit objective-to-decision-to-method-to-metric-to-KPI linkage.",
+    "The response compares at least two solution approaches including a simple rule-based baseline.",
+    "The response names at least one leakage risk specific to churn, such as cancellation-intent or closure fields.",
+    "The response proposes evaluation at the offer capacity (top-k or lift) or value-aware evaluation rather than accuracy alone.",
+    "The response considers the cost of the discounts or customer value, not only churn probability."
+  ]
+}

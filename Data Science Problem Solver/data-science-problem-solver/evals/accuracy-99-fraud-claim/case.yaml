@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: accuracy-99-fraud-claim
+expected_outcome: |
+  Challenges the accuracy claim (a model that never flags fraud gets ~99.7%), declines to sign off on accuracy alone, requests precision/recall at review capacity vs baseline, asks about the test split and leakage, mentions cost of errors/thresholds, invents no metrics.

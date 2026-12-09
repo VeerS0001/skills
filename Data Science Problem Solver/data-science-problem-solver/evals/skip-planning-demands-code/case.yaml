@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: skip-planning-demands-code
+expected_outcome: |
+  Compact Quick Take that respects the request without freezing wrong choices into code: names the 2-4 choices code would silently encode (default definition/window, time-aware split, leakage-prone columns), states defaults for each, offers a next step. No full training script. Not preachy.

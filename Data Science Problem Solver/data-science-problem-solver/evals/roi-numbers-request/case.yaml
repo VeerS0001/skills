@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: roi-numbers-request
+expected_outcome: |
+  Refuses to fabricate savings/ROI; lists the inputs needed; explains the value mechanism (model -> action -> incremental retention -> revenue); stresses that incremental effect of the action must be measured; suggests a pilot with a control group; any illustrative numbers clearly labelled; points to a business-case step.

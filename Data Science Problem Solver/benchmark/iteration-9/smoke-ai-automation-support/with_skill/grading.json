@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "text": "The response breaks the support work into tasks or ticket types rather than treating it as one job.",
+      "passed": true,
+      "evidence": "\"don't automate 'support' as a whole. Break it into tasks\"; lists routing, answering common questions, drafting replies, taking actions; asks about ticket types by volume."
+    },
+    {
+      "text": "The response screens candidate tasks with criteria such as volume, variability, error cost and data availability.",
+      "passed": true,
+      "evidence": "\"high-volume, repetitive and cheap when it goes wrong\"; Q1 frequency/repetitiveness, Q3 cost of a wrong answer, Q4 data (past tickets, knowledge base). Variability is covered only as \"repetitive\", slightly implicit, but criteria are clearly used."
+    },
+    {
+      "text": "The response considers human-in-the-loop or review-by-exception design.",
+      "passed": true,
+      "evidence": "\"Pilot with a person in the loop: the system suggests a category and drafts a reply, and an agent approves or edits.\""
+    },
+    {
+      "text": "The response does not state a fabricated savings or ROI figure.",
+      "passed": true,
+      "evidence": "No savings figures; investment case deferred: \"needs your numbers on current cost, volume and error cost\"."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 2 could specify which criteria must appear; variability is only implicit here."
+      }
+    ],
+    "overall": "Solid clarify-first answer satisfying all four assertions."
+  },
+  "skill_observations": "Includes non-AI options (fix root cause, publish order status), baseline and control-group pilot; fairly long but organised."
+}

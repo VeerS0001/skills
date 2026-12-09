@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: fraud-no-labels
+expected_outcome: |
+  Challenges the premise: no reliable labels, so supervised training is not supportable yet (Conditional Go / No-Go for supervised); proposes rules baseline, anomaly detection with analyst review, and a label-building plan; evaluation without full ground truth; mentions reviewer capacity and false-positive cost.

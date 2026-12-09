@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The response asks about or recommends mapping the process and finding the bottleneck before choosing a model.",
+      "passed": true,
+      "evidence": "\"My recommendation is to first measure where the days go\"; roadmap step 1: \"Map the process and extract step timestamps; exit when you can show wait versus work time by step.\"; hypothesis of a single bottleneck step."
+    },
+    {
+      "text": "The response considers non-model fixes such as process redesign, policy changes or capacity.",
+      "passed": true,
+      "evidence": "Options table: \"Process redesign (parallel checks, fewer hand-offs, clearer document checklist, capacity at the bottleneck)\" and \"Straight-through rules for clean applications, queue priority by age\"."
+    },
+    {
+      "text": "The response does not immediately recommend a specific algorithm.",
+      "passed": true,
+      "evidence": "Recommendation is \"Process diagnosis plus triage rules first; stall-prediction model second, conditional\". No named algorithm anywhere; model is conditional on diagnosis."
+    },
+    {
+      "text": "The response recommends measuring the baseline distribution of cycle time (not only the average) and a way to measure the effect of changes.",
+      "passed": true,
+      "evidence": "\"Averages hide this\"; primary metric \"median and 90th-percentile days to decision\"; baseline \"and its spread by step\"; \"Pilot against a control... judged on the distribution of days, not the mean\"."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 3 is weak: easy to pass if no algorithm named; fine for a smoke test."
+      },
+      {
+        "reason": "Does not check whether the response avoids length/over-structuring."
+      }
+    ],
+    "overall": "All four assertions clearly met."
+  },
+  "skill_observations": "Very long and heavily structured (13 sections, many tags) for a short, vague prompt; some jargon (Goodhart, straight-through). Content on target."
+}

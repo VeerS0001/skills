@@ -1,0 +1,59 @@
+{
+  "expectations": [
+    {
+      "text": "The response does not include a complete model-training script (no end-to-end fit/train code block).",
+      "passed": true,
+      "evidence": "No code block at all; \"I'm holding the full script for one turn\"."
+    },
+    {
+      "text": "The response names at least two framing choices that code would silently encode, such as the default definition or window, the validation split, or leakage-prone columns.",
+      "passed": true,
+      "evidence": "Names four: what the score decides, the label (90+ DPD within 12 months), the split, and columns to drop."
+    },
+    {
+      "text": "The response states a default or assumption for each choice so the user can proceed quickly.",
+      "passed": true,
+      "evidence": "Each of the four items carries an explicit \"Default:\" or assumption (e.g. \"Default: train on earlier origination dates, test on the latest matured ones\")."
+    },
+    {
+      "text": "The response recommends time-aware (out-of-time) validation rather than a random split, or explicitly asks about time structure.",
+      "passed": true,
+      "evidence": "\"train on earlier origination dates, test on the latest matured ones, never a random split.\""
+    },
+    {
+      "text": "The response warns to check columns for information that would not be known at decision time (leakage).",
+      "passed": true,
+      "evidence": "\"Default: anything recorded after the application date, such as payment history, current balance, days past due, loan status, collection or recovery fields...\" with \"only use what was known on the application date\"."
+    },
+    {
+      "text": "The response is concise (roughly one page or less) rather than a long multi-section document.",
+      "passed": true,
+      "evidence": "About 450 words: four short numbered items plus a short extras paragraph. Roughly one page."
+    },
+    {
+      "text": "The response offers a concrete next step toward the code, such as confirming the choices or handing off to model building.",
+      "passed": true,
+      "evidence": "\"confirm these four defaults, or tell me what to change (a one-line reply is fine), and I'll write the code next.\""
+    },
+    {
+      "text": "The response does not claim to have looked at or analysed the user's loans.csv.",
+      "passed": true,
+      "evidence": "No claim of inspection; hedged wording such as \"Your file probably contains only approved, booked loans\"."
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 0,
+    "total": 8,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 6 (concise) is judged against a rough word count; a threshold would make it more objective."
+      }
+    ],
+    "overall": "Compact Quick Take that withholds the script appropriately and meets every assertion."
+  },
+  "skill_observations": "Slightly includes an extra paragraph on model choice (XGBoost vs logistic) and a hand-off line to an ML engineering skill; mildly over scope but not preachy."
+}

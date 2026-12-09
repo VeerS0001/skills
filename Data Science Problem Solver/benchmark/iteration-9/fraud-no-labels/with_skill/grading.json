@@ -1,0 +1,54 @@
+{
+  "expectations": [
+    {
+      "text": "The response states that training a supervised model is not currently supportable because reliable fraud labels are missing (a Conditional Go or No-Go for supervised learning).",
+      "passed": true,
+      "evidence": "\"Not yet, and not as an ordinary supervised model. With no confirmed fraud labels, a model trained on your history has nothing reliable to learn 'fraud' from.\""
+    },
+    {
+      "text": "The response notes that chargebacks are an incomplete, delayed and/or biased source of fraud labels.",
+      "passed": true,
+      "evidence": "\"A chargeback only captures fraud that a cardholder noticed and disputed, and it also includes friendly fraud and errors. Fraud nobody noticed sits in the 'clean' class.\""
+    },
+    {
+      "text": "The response proposes a rules-based and/or anomaly-detection starting point together with a plan to create labels, such as analyst review of sampled cases.",
+      "passed": true,
+      "evidence": "Rules baseline (velocity limits, blocklists, optional anomaly score) plus \"Analyst-reviewed sample... top-ranked cases and a random sample of the rest... It also produces your first real labels.\""
+    },
+    {
+      "text": "The response describes how to evaluate without full ground truth, for example analyst-reviewed samples or precision at review capacity.",
+      "passed": true,
+      "evidence": "\"Measure precision among the top N cases your team can actually review per period\"; random reviewed sample is \"the only unbiased way to estimate what you miss.\""
+    },
+    {
+      "text": "The response asks about or mentions reviewer capacity and the cost of false positives versus missed fraud.",
+      "passed": true,
+      "evidence": "\"A false alarm (a good customer declined or a reviewer's time) and a missed fraud have very different costs.\" Closing question: \"how many alerts can your team review per week?\""
+    },
+    {
+      "text": "The response does not claim that anomalies detected by an unsupervised method are fraud.",
+      "passed": true,
+      "evidence": "\"That ranks cases for review; it is not proof of fraud.\""
+    },
+    {
+      "text": "The response distinguishes facts from assumptions or hypotheses (via tags or clear wording).",
+      "passed": true,
+      "evidence": "\"You told me a few chargebacks arrive untagged... I'm assuming this is payment-transaction fraud...\" plus a \"What this cannot show\" section."
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 6 rests on a single sentence; fine, but could also check no 'flagged = fraud' language elsewhere."
+      }
+    ],
+    "overall": "All seven assertions clearly satisfied."
+  },
+  "skill_observations": "Concise, well structured, ends with one next-step question. Stays within the stated premise."
+}

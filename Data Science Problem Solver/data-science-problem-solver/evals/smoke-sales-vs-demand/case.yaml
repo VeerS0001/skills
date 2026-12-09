@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: smoke-sales-vs-demand
+expected_outcome: |
+  Smoke test of sales/demand forecasting playbooks: flags that sales understate demand when stocked out, horizon must cover replenishment lead time, probabilistic output, rolling backtest, baselines.

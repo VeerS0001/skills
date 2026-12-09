@@ -1,0 +1,15 @@
+{
+  "eval_name": "delinquency-censoring-walkthrough",
+  "prompt": "We want to predict which accounts will move from the 1-29 DPD bucket to 60+ over the next quarter. We have monthly snapshots for the past 18 months. I'm a business analyst and new to this, so please walk me through how to set this up and why.",
+  "assertions": [
+    "The response writes a precise target definition covering unit of analysis, as-of snapshot, horizon and the starting-state population.",
+    "The response explains right-censoring: the most recent snapshots cannot be labelled because the full horizon has not been observed.",
+    "The response includes at least one Concept Note or equivalent teaching block covering what the concept is, why it matters here, an example and what to do.",
+    "Any teaching numbers are explicitly labelled as illustrative and not real data; if no example numbers are used this passes.",
+    "The response handles absorbing or competing states such as paid-off, closed or charged-off accounts in the setup.",
+    "The response recommends time-aware validation grouped by account and notes that repeated or overlapping snapshots create correlated rows.",
+    "The response distinguishes portfolio-level roll-rate forecasting from account-level prediction and recommends a roll-rate baseline.",
+    "The response notes the limits of a stable-transition-matrix (Markov) assumption such as history, seasonality or policy changes.",
+    "The response mentions treatment confounding (collections actions affect transitions) or how cure is defined and its persistence."
+  ]
+}

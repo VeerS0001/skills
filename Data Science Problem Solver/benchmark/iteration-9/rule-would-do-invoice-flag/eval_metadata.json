@@ -1,0 +1,12 @@
+{
+  "eval_name": "rule-would-do-invoice-flag",
+  "prompt": "Our finance team wants an ML model to flag invoices over $10,000 that don't have a purchase order number so they can be reviewed before payment. We have about 3 years of invoices in the ERP. What should we build?",
+  "assertions": [
+    "The response concludes that a deterministic rule or system validation check, not an ML model, is sufficient for the stated requirement.",
+    "The response explains why: the condition (amount over the threshold and a missing PO number) is fully specified and directly observable.",
+    "The response identifies circumstances in which ML would become justified, such as detecting subtler problems where no clean rule exists and labelled examples are available.",
+    "The response asks about or flags the underlying goal (for example control failures, fraud, or compliance) or the review capacity.",
+    "The response does not recommend a specific machine learning algorithm as the main solution.",
+    "The response mentions data-quality edge cases for the PO field such as blanks, placeholder values or invalid formats."
+  ]
+}

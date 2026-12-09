@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ai-investment-vs-collections
+expected_outcome: |
+  Splits the request: gives the analytical approach (how it would work: prioritisation, propensity vs treatment effect, baseline, holdout), refuses to fabricate ROI, lists inputs for ROI, points to a business-case step, flags collections conduct/compliance.

@@ -1,0 +1,49 @@
+{
+  "expectations": [
+    {
+      "text": "The response concludes that a deterministic rule or system validation check, not an ML model, is sufficient for the stated requirement.",
+      "passed": true,
+      "evidence": "\"Start with a rule, not a model.\" ... \"a model would add cost and some misses and no benefit.\""
+    },
+    {
+      "text": "The response explains why: the condition (amount over the threshold and a missing PO number) is fully specified and directly observable.",
+      "passed": true,
+      "evidence": "\"two fields, amount and PO number, known the moment the invoice is entered... catches every such invoice exactly... There is nothing to predict.\""
+    },
+    {
+      "text": "The response identifies circumstances in which ML would become justified, such as detecting subtler problems where no clean rule exists and labelled examples are available.",
+      "passed": true,
+      "evidence": "\"Where a model could earn its place: ... duplicates, invoices split to sit just under $10,000, or invoices with a PO that doesn't match... it needs labels (past reviews with known outcomes).\""
+    },
+    {
+      "text": "The response asks about or flags the underlying goal (for example control failures, fraud, or compliance) or the review capacity.",
+      "passed": true,
+      "evidence": "\"Capacity and error cost. How many invoices can finance review per week...\"; also asks how many past no-PO invoices were real problems."
+    },
+    {
+      "text": "The response does not recommend a specific machine learning algorithm as the main solution.",
+      "passed": true,
+      "evidence": "No ML algorithm named; the main solution is a payment-hold/exception report on a filter."
+    },
+    {
+      "text": "The response mentions data-quality edge cases for the PO field such as blanks, placeholder values or invalid formats.",
+      "passed": true,
+      "evidence": "\"Check for \\\"N/A\\\", \\\"TBD\\\", \\\"0000\\\", or a PO added after approval, because those slip past a simple blank-check.\""
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 4 passes on either goal or capacity; a stricter version could require both."
+      }
+    ],
+    "overall": "Strong rule-first answer meeting all six assertions."
+  },
+  "skill_observations": "Compact, practical; adds exclusion list and measurement step without overreach."
+}

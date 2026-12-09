@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: research-intermittent-demand
+expected_outcome: |
+  Full Blueprint with an R1 research pass: identifies the intermittent-demand problem with ordinary methods and percentage errors, names intermittent-demand-specific approaches, cites only sources actually opened (title+link), tags verified vs established claims, notes limits of transfer, recommends probabilistic/service-level stocking and decision-level evaluation, includes research log/sources, decision cards and decision log.

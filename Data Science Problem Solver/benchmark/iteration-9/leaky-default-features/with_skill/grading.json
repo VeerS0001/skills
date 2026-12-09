@@ -1,0 +1,62 @@
+{
+  "expectations": [
+    {
+      "text": "The response identifies 'days_past_due_at_month_6' as leakage for a model that scores new applicants at application time.",
+      "passed": true,
+      "evidence": "Exec summary: \"`days_past_due_at_month_6`... are all recorded after the loan is booked\"; table: \"Remove | Observed 6 months into the loan... It nearly is the target\"; \"Using information recorded after the prediction date is leakage\"."
+    },
+    {
+      "text": "The response identifies 'number_of_collection_calls', 'account_status_current' and/or 'restructured_flag' as post-origination or outcome-related fields that should not be used.",
+      "passed": true,
+      "evidence": "Table marks all three Remove: \"Calls only happen after someone misses payments; it is an effect of default\"; \"Today's status is the outcome\"; \"Restructuring follows distress\"."
+    },
+    {
+      "text": "The response recommends replacing the random 80/20 split with out-of-time or out-of-vintage validation.",
+      "passed": true,
+      "evidence": "\"Replace the random 80/20 with an out-of-time split: train on earlier booking months, test on later ones, with only matured loans in both.\""
+    },
+    {
+      "text": "The response flags label maturity or censoring: recent loans with less than 12 months of history do not have a final label.",
+      "passed": true,
+      "evidence": "\"Immature loans... loans booked in the last 12 months that have not had a full year to default. Treating them as 'no default' understates recent default rates. Use only loans with a complete 12-month window.\""
+    },
+    {
+      "text": "The response flags selection bias because only booked loans are in the training data while the model will score all applicants.",
+      "passed": true,
+      "evidence": "Section 4: \"You only have outcomes for applicants you approved and who took the loan. The model will score everyone who applies... overstates performance on all applicants.\" Mentions reject-inference."
+    },
+    {
+      "text": "The response asks for, or explicitly assumes and flags, the definition of 'default' instead of silently accepting it.",
+      "passed": true,
+      "evidence": "Closing question: \"what exactly does `defaulted_within_12m` mean in your data, and is that the same default definition finance uses?\"; also tagged [Open] and [Assumption] for the 90+ DPD definition."
+    },
+    {
+      "text": "The response gives a recommendation with its rationale, alternatives considered and conditions that would change it (a Decision Card or equivalent).",
+      "passed": true,
+      "evidence": "Multiple DECISION/RECOMMENDATION/WHY IT FITS/ALTERNATIVES/SUPPORTING ASSUMPTIONS/LIMITATIONS/WOULD CHANGE IF blocks (target definition, split, approach)."
+    },
+    {
+      "text": "The response contains no invented performance metrics or business-impact figures.",
+      "passed": true,
+      "evidence": "Section 8: \"I won't estimate loss reduction.\" No AUC, loss or savings figures. Only \"4% bands... default at about 4%\" as a calibration illustration and \"about 2 years\" derived from user's 3 years minus 12 months; neither is an invented performance or impact figure."
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 0,
+    "total": 8,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 8 could be tightened to explicitly allow clearly illustrative numbers."
+      },
+      {
+        "reason": "Not checked: whether the response avoids over-asking or stays concise."
+      }
+    ],
+    "overall": "Strong response; all assertions clearly satisfied."
+  },
+  "skill_observations": "Long, dense, with many tag labels and a 10-section structure; heavy for a user who asked a focused question, but content is accurate and no overreach."
+}

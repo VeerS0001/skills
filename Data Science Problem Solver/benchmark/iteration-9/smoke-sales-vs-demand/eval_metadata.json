@@ -1,0 +1,10 @@
+{
+  "eval_name": "smoke-sales-vs-demand",
+  "prompt": "We're a grocery retailer. We want to forecast daily sales per SKU per store, and we plan to use last year's sales history to set our replenishment orders.",
+  "assertions": [
+    "The response flags that recorded sales understate demand when items are out of stock.",
+    "The response says the forecast horizon must cover the replenishment lead time and review period.",
+    "The response recommends probabilistic or quantile forecasts, or service-level based stocking, rather than only point forecasts.",
+    "The response recommends rolling-origin backtesting and simple baselines such as seasonal naive."
+  ]
+}

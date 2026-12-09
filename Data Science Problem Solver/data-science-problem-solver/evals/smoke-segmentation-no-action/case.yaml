@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: smoke-segmentation-no-action
+expected_outcome: |
+  Smoke test of the segmentation playbook: asks what action each segment will get, proposes a rule/RFM baseline, evaluates by stability and actionability, does not choose k from an elbow alone.

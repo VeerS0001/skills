@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: smoke-process-optimization
+expected_outcome: |
+  Smoke test of the process-optimization playbook: understands the process and the bottleneck first, considers non-model fixes, does not jump to a model, defines baseline/measurement.

@@ -1,0 +1,18 @@
+{
+  "eval_name": "collections-propensity-to-pay",
+  "prompt": "We're a consumer lender with a collections team of about 40 agents. Accounts go delinquent from day 1. We want a propensity-to-pay model so agents call the right people first. We have 2 years of account snapshots, payment history, and call logs with outcomes. Please lay out the full approach.",
+  "assertions": [
+    "The response defines or asks for a precise definition of 'pay' or 'cure', with unit of analysis, as-of date and horizon.",
+    "The response identifies self-cure (accounts that pay without contact) and distinguishes propensity to pay from the incremental effect of contacting.",
+    "The response recommends a randomised holdout or control group to measure the incremental effect.",
+    "The response flags leakage from call-log outcome fields that are recorded after the as-of date.",
+    "The response evaluates at agent capacity (top-k or calls per day) instead of overall accuracy.",
+    "The response recommends time-based (out-of-time) validation with grouping by account.",
+    "The response includes a Translation Chain table.",
+    "The response includes at least three Decision Cards, each with alternatives and a 'would change if' element.",
+    "The response flags collections conduct or compliance considerations.",
+    "The response compares at least two approaches, including a rule-based baseline.",
+    "The response recommends hand-offs to other specialist capabilities such as data profiling, experiments or statistics, and model building.",
+    "The response contains no invented performance or ROI figures."
+  ]
+}

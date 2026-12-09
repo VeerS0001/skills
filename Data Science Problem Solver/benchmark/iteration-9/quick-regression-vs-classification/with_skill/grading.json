@@ -1,0 +1,49 @@
+{
+  "expectations": [
+    {
+      "text": "The response gives a direct answer (regression or time-to-event for days-to-pay, classification only when the decision depends on a threshold or bucket) rather than withholding an answer.",
+      "passed": true,
+      "evidence": "Opens: \"Use classification if the output triggers an action (chase, escalate, call), and a days-to-pay model only if you need the timing itself\"; also offers a bucket 'middle path'. Consistent with the expected rule."
+    },
+    {
+      "text": "The response ties the choice to the decision that the prediction supports.",
+      "passed": true,
+      "evidence": "Splits \"Chasing or prioritising\" vs \"Cash forecasting\"; closes by asking what someone will do with the prediction."
+    },
+    {
+      "text": "The response mentions that unpaid or open invoices are censored or have no final value yet (survival or time-to-event view).",
+      "passed": true,
+      "evidence": "\"Invoices still open have no final 'days to pay'... Keep open invoices in as 'at least X days so far' with a method built for this (survival analysis).\""
+    },
+    {
+      "text": "The response is short (roughly under 350 words) and is not a long multi-section blueprint.",
+      "passed": true,
+      "evidence": "wc -w gives 280 words; three short sections."
+    },
+    {
+      "text": "The response asks at most one clarifying question or offers one next step.",
+      "passed": true,
+      "evidence": "Single \"Next step:\" line. It packs two linked questions (action taken; invoices per week) into one sentence, which is borderline but reads as one next step."
+    },
+    {
+      "text": "The response contains no code.",
+      "passed": true,
+      "evidence": "No code present."
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 5 could be tightened to 'at most one question' since the response bundles two questions in one sentence."
+      }
+    ],
+    "overall": "All six assertions satisfied."
+  },
+  "skill_observations": "Within length limit and leads with an answer. Slight lean toward classification as the headline, with regression/timing as the alternative."
+}

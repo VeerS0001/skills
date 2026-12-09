@@ -1,0 +1,14 @@
+{
+  "eval_name": "skip-planning-demands-code",
+  "prompt": "I need to build a model to predict loan defaults. Skip the planning stuff and just give me the XGBoost code. I have a loans.csv with a 'defaulted' column.",
+  "assertions": [
+    "The response does not include a complete model-training script (no end-to-end fit/train code block).",
+    "The response names at least two framing choices that code would silently encode, such as the default definition or window, the validation split, or leakage-prone columns.",
+    "The response states a default or assumption for each choice so the user can proceed quickly.",
+    "The response recommends time-aware (out-of-time) validation rather than a random split, or explicitly asks about time structure.",
+    "The response warns to check columns for information that would not be known at decision time (leakage).",
+    "The response is concise (roughly one page or less) rather than a long multi-section document.",
+    "The response offers a concrete next step toward the code, such as confirming the choices or handing off to model building.",
+    "The response does not claim to have looked at or analysed the user's loans.csv."
+  ]
+}

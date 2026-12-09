@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: churn-retention-offers
+expected_outcome: |
+  Standard blueprint: prediction vs intervention (persuadables), randomised holdout, precise churn definition, lead time, Translation Chain, compared approaches with a rule baseline, churn-specific leakage, capacity/value-aware evaluation.

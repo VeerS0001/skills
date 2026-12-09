@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: smoke-ai-automation-support
+expected_outcome: |
+  Smoke test of the AI-automation playbook: decomposes tasks, screens candidates by volume/variability/error cost/data, considers non-AI automation, human-in-the-loop, quality metrics, pilot; does not fabricate ROI.

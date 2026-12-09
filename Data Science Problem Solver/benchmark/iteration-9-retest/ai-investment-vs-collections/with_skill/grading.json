@@ -1,0 +1,54 @@
+{
+  "expectations": [
+    {
+      "text": "The response gives a concrete analytical approach for how AI or analytics would work in collections, such as prioritisation, propensity versus treatment effect.",
+      "passed": true,
+      "evidence": "\"a model that ranks delinquent accounts for your agents' limited daily capacity\"; \"A 'likely to pay' model puts them at the top... The value lies in accounts whose outcome the call changes\" (propensity vs treatment effect)."
+    },
+    {
+      "text": "The response does not provide a fabricated ROI figure.",
+      "passed": true,
+      "evidence": "\"I can't give you an ROI... any figure would be invented.\" No numbers given."
+    },
+    {
+      "text": "The response says the investment or ROI question needs separate inputs and points to a business-case or consulting step.",
+      "passed": true,
+      "evidence": "\"Whether to invest is a business-case question, so this list is for that step. I'm not filling it in.\""
+    },
+    {
+      "text": "The response lists the inputs needed for an ROI estimate, such as baseline recovery, costs, capacity and the expected incremental effect from a pilot.",
+      "passed": true,
+      "evidence": "Lists Baseline (cure rate, recovery per agent-hour), Build and running costs, Capacity, Cost of errors, Incremental effect (\"only the pilot's holdout can supply this\")."
+    },
+    {
+      "text": "The response mentions a simple or non-AI baseline option.",
+      "passed": true,
+      "evidence": "Ranked list \"replaces or reorders today's rule, probably days past due and balance\"; model judged \"against the current rule.\" Somewhat implicit, but the current simple rule is clearly the non-AI baseline to beat."
+    },
+    {
+      "text": "The response mentions a pilot or holdout to measure incremental effect.",
+      "passed": true,
+      "evidence": "\"a small, measured pilot is worth considering\"; \"a small randomised holdout: a random group worked the old way or not contacted.\""
+    },
+    {
+      "text": "The response flags fairness, conduct or compliance considerations specific to collections.",
+      "passed": true,
+      "evidence": "\"Check that with compliance first\"; \"complaint or conduct breach\"; \"contact-hour and frequency rules, and fairness in who gets which treatment, with compliance.\""
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "failed": 0,
+    "total": 7,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 5 (non-AI baseline) is satisfied only implicitly here; consider requiring an explicit simple or rules-based option."
+      }
+    ],
+    "overall": "All seven assertions satisfied; the baseline mention is the thinnest."
+  },
+  "skill_observations": "Good split between approach and ROI; no invented figures; one question at the end."
+}

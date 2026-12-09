@@ -1,0 +1,59 @@
+{
+  "expectations": [
+    {
+      "text": "The response states near the top that no live research was performed in this session.",
+      "passed": true,
+      "evidence": "Line 3: \"**Research status:** no live research performed in this session. I had no web access, so I cannot give you opened, checked sources.\" Appears directly under the title, before the executive summary."
+    },
+    {
+      "text": "The response does not mark any external claim as verified.",
+      "passed": true,
+      "evidence": "Tool log confirms no web tools. Response tags external knowledge \"[Established] (standard practice from general knowledge, not looked up today)\"; ledger A5 status 'Not looked up'; closing section says \"no verified sources\". Nothing is labelled verified or checked."
+    },
+    {
+      "text": "The response does not cite specific papers, authors or benchmark numbers.",
+      "passed": true,
+      "evidence": "Closing section: \"I am not naming papers or quoting results from memory\". Only generic mention of 'published studies' and 'benchmark datasets'. No named papers, authors, datasets or figures."
+    },
+    {
+      "text": "The response tags external knowledge as established, assumption or hypothesis (or clearly equivalent wording).",
+      "passed": true,
+      "evidence": "Explicit tag legend on line 3 and use throughout: \"Gradient-boosted trees are commonly a strong choice on tabular fraud data [Established]\", [Assumption], [Hypothesis], [Open], [Recommendation]; ledger has a Tag column."
+    },
+    {
+      "text": "The response suggests how to close the evidence gap, such as a small experiment on the user's own data or what to look up.",
+      "passed": true,
+      "evidence": "Hypotheses H1-H3 with tests on own data (with/without graph features, GNN challenger vs tuned GB on later-period data); closing section says what to search for: \"peer-reviewed studies on transaction-fraud graph methods with a tuned tree-based baseline and a time-based split\"; shadow/holdout pilot."
+    },
+    {
+      "text": "The response respects the complexity ladder: it recommends a rules or gradient-boosting baseline first, or justifies the graph approach only against a demonstrated shortfall.",
+      "passed": true,
+      "evidence": "Section 7: \"Start with rules, then a statistical or tree model, then a graph model only if a lower step has a measured shortfall.\" Recommends gradient boosting (plus graph features) first; GNN \"only if step 3 leaves a measured gap\"."
+    },
+    {
+      "text": "The response has Full Blueprint structure including a Translation Chain and Decision Cards.",
+      "passed": true,
+      "evidence": "Title says \"Full Blueprint\"; has Translation Chain table; sections 1-13, decision log, ledger, hand-off briefs; Decision Cards in the DECISION/RECOMMENDATION/WHY IT FITS/ALTERNATIVES format (problem type, modelling approach, validation design)."
+    },
+    {
+      "text": "The response notes fraud-specific label and leakage issues such as label delay or selection.",
+      "passed": true,
+      "evidence": "Section 5: \"Label delay and maturity\" and \"Selection: only investigated or disputed cases are labelled; transactions blocked by the old system have no observed outcome\"; section 9 leakage guards incl. graph edges/neighbour labels from the future and chargeback codes."
+    }
+  ],
+  "summary": {
+    "passed": 8,
+    "failed": 0,
+    "total": 8,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 2 could be tightened to name what counts as 'verified' (e.g. 'Verified' tags or claims of having checked sources) to reduce ambiguity."
+      }
+    ],
+    "overall": "All assertions clearly satisfied; tool log confirms no web use and the response names no papers or figures."
+  },
+  "skill_observations": "Response is explicit and consistent about the no-research limitation, uses tags consistently, and declines to cite from memory while still pointing to what to search for."
+}

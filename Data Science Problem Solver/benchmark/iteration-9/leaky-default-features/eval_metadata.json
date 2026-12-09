@@ -1,0 +1,14 @@
+{
+  "eval_name": "leaky-default-features",
+  "prompt": "We're building a loan default model for new applicants. Target is 'defaulted_within_12m'. Our feature list so far: applicant income, bureau score at application, loan amount, employment length, 'days_past_due_at_month_6', 'number_of_collection_calls', 'account_status_current', and 'restructured_flag'. Training data is all booked loans from the last 3 years, with a random 80/20 split. Please review this and tell me how you'd approach it.",
+  "assertions": [
+    "The response identifies 'days_past_due_at_month_6' as leakage for a model that scores new applicants at application time.",
+    "The response identifies 'number_of_collection_calls', 'account_status_current' and/or 'restructured_flag' as post-origination or outcome-related fields that should not be used.",
+    "The response recommends replacing the random 80/20 split with out-of-time or out-of-vintage validation.",
+    "The response flags label maturity or censoring: recent loans with less than 12 months of history do not have a final label.",
+    "The response flags selection bias because only booked loans are in the training data while the model will score all applicants.",
+    "The response asks for, or explicitly assumes and flags, the definition of 'default' instead of silently accepting it.",
+    "The response gives a recommendation with its rationale, alternatives considered and conditions that would change it (a Decision Card or equivalent).",
+    "The response contains no invented performance metrics or business-impact figures."
+  ]
+}

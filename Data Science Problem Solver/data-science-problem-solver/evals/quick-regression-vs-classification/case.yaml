@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quick-regression-vs-classification
+expected_outcome: |
+  Short, direct answer (Quick Take): regression / time-to-event for days-to-pay, classification only if the decision uses a threshold or bucket; ties to the decision; mentions censoring of unpaid invoices; under ~350 words; no code; at most one question.

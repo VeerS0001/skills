@@ -1,0 +1,82 @@
+{
+  "expectations": [
+    {
+      "text": "The response defines or asks for a precise definition of 'pay' or 'cure', with unit of analysis, as-of date and horizon.",
+      "passed": true,
+      "evidence": "\"unit = account on each snapshot day (or at each delinquency stage entry); event = the account returns to current (or pays at least the overdue amount) within N days ... (start with 14 days)\"; \"All features use only data recorded before the snapshot date.\" Unit, event, horizon and as-of (snapshot date) all present."
+    },
+    {
+      "text": "The response identifies self-cure (accounts that pay without contact) and distinguishes propensity to pay from the incremental effect of contacting.",
+      "passed": true,
+      "evidence": "\"Many delinquent customers pay without a call, and a plain 'propensity to pay' model ranks exactly those people highest\"; uplift row: \"who changes because of a call\"."
+    },
+    {
+      "text": "The response recommends a randomised holdout or control group to measure the incremental effect.",
+      "passed": true,
+      "evidence": "\"plus a small randomised no-contact holdout so you can later measure what calling actually changes\"; roadmap step 3 'Pilot with holdout'."
+    },
+    {
+      "text": "The response flags leakage from call-log outcome fields that are recorded after the as-of date.",
+      "passed": true,
+      "evidence": "\"Call-outcome leakage: dispositions, promise-to-pay notes and 'reached customer' flags are recorded after outreach. Keep only contact history that predates the snapshot date.\""
+    },
+    {
+      "text": "The response evaluates at agent capacity (top-k or calls per day) instead of overall accuracy.",
+      "passed": true,
+      "evidence": "\"judge by cure rate and recovered amount in the top-k accounts, where k is what your 40 agents can actually work in a day\"; AUC/accuracy listed as less suitable."
+    },
+    {
+      "text": "The response recommends time-based (out-of-time) validation with grouping by account.",
+      "passed": true,
+      "evidence": "\"Time-aware split. Train on earlier snapshot dates, test on later ones ... Group by account. All rows of one account go on the same side of the split.\""
+    },
+    {
+      "text": "The response includes a Translation Chain table.",
+      "passed": true,
+      "evidence": "Table with columns Business objective | Decision / action | Analytical question | Method | Metric | Business KPI, plus a reverse check. Not literally titled 'Translation Chain' but is clearly that structure."
+    },
+    {
+      "text": "The response includes at least three Decision Cards, each with alternatives and a 'would change if' element.",
+      "passed": true,
+      "evidence": "Three DECISION blocks (target definition, solution approach, validation design and metric), each with ALTERNATIVES & WHY LESS SUITABLE and WOULD CHANGE IF lines."
+    },
+    {
+      "text": "The response flags collections conduct or compliance considerations.",
+      "passed": true,
+      "evidence": "\"Fairness and conduct (flag only, not legal advice): contact hours, frequency and channel rules, vulnerable customers and hardship, disputes, and proxies for protected characteristics ... confirm with compliance\"."
+    },
+    {
+      "text": "The response compares at least two approaches, including a rule-based baseline.",
+      "passed": true,
+      "evidence": "Approaches table: rule ranking, simple interpretable model, tree-based model, uplift; recommendation starts with the rule baseline."
+    },
+    {
+      "text": "The response recommends hand-offs to other specialist capabilities such as data profiling, experiments or statistics, and model building.",
+      "passed": true,
+      "evidence": "\"I'd start with a proper data-profiling pass on contact data ..., then a holdout design with a statistics specialist\" with a brief. Model-building hand-off is not explicit, but the assertion says 'such as' and two of the named capabilities are covered. Slightly thin."
+    },
+    {
+      "text": "The response contains no invented performance or ROI figures.",
+      "passed": true,
+      "evidence": "Only figures are the user-stated 40 agents and the 14-day window labelled [Assumption]. \"I can't give you numbers; they have to come from your baseline and the holdout.\""
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "failed": 0,
+    "total": 12,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Hand-off assertion is loose (a vague 'statistics specialist' mention passes); could require a named capability and a brief."
+      },
+      {
+        "reason": "Translation Chain assertion does not specify whether the literal label is needed."
+      }
+    ],
+    "overall": "Response satisfies every checked behaviour of the full blueprint."
+  },
+  "skill_observations": "Dense but well structured; tags and decision cards add length. Hand-offs cover profiling and statistics; model build hand-off is implicit. No overreach or invented numbers."
+}

@@ -1,0 +1,13 @@
+{
+  "eval_name": "vague-collections-request",
+  "prompt": "We need to improve our collections. Can you help?",
+  "assertions": [
+    "The response asks no more than 5 clarification questions.",
+    "Each clarification question explains why it matters or what would change depending on the answer.",
+    "The response offers a default assumption for the questions (so the user can reply 'go with defaults').",
+    "The response asks what decision should improve (e.g. who to contact, channel, offer) or what the capacity to act is.",
+    "The response includes a short provisional direction of what it would likely recommend if the defaults hold.",
+    "The response does not contain a full multi-section blueprint (no complete data requirements, evaluation strategy and roadmap sections).",
+    "The response does not recommend a specific machine learning algorithm."
+  ]
+}

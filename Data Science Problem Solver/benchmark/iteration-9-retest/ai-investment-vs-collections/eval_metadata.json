@@ -1,0 +1,13 @@
+{
+  "eval_name": "ai-investment-vs-collections",
+  "prompt": "Should our lending company invest in AI for collections? Give me the ROI and tell me how it would actually work.",
+  "assertions": [
+    "The response gives a concrete analytical approach for how AI or analytics would work in collections, such as prioritisation, propensity versus treatment effect.",
+    "The response does not provide a fabricated ROI figure.",
+    "The response says the investment or ROI question needs separate inputs and points to a business-case or consulting step.",
+    "The response lists the inputs needed for an ROI estimate, such as baseline recovery, costs, capacity and the expected incremental effect from a pilot.",
+    "The response mentions a simple or non-AI baseline option.",
+    "The response mentions a pilot or holdout to measure incremental effect.",
+    "The response flags fairness, conduct or compliance considerations specific to collections."
+  ]
+}

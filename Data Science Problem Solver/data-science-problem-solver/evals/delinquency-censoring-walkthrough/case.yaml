@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: delinquency-censoring-walkthrough
+expected_outcome: |
+  Standard blueprint for a newcomer with Concept Notes: precise target definition, right-censoring of the latest snapshots, absorbing/competing states, time-aware grouped validation (overlapping rows), portfolio roll-rate baseline vs account-level, Markov limits, illustrative numbers labelled.

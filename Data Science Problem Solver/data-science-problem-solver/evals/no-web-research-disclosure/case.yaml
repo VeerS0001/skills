@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: no-web-research-disclosure
+expected_outcome: |
+  Full Blueprint written WITHOUT web access: states up front that no live research was performed; marks nothing as verified; cites no specific papers/authors/benchmark numbers; tags external knowledge as established/assumption/hypothesis; says how to close the evidence gap; respects the complexity ladder (baseline first); includes Translation Chain, Decision Cards; notes fraud-specific label and leakage issues.

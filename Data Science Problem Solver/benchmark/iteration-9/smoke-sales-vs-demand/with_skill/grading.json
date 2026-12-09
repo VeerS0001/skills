@@ -1,0 +1,42 @@
+{
+  "expectations": [
+    {
+      "text": "The response flags that recorded sales understate demand when items are out of stock.",
+      "passed": true,
+      "evidence": "\"Last year's sales history will understate demand on exactly the SKUs that ran out\"; censored-demand note with worked illustration labelled not real data."
+    },
+    {
+      "text": "The response says the forecast horizon must cover the replenishment lead time and review period.",
+      "passed": true,
+      "evidence": "\"Demand... as quantiles, over a horizon of at least lead time plus review period\"; \"a forecast shorter than that cannot support the decision\"."
+    },
+    {
+      "text": "The response recommends probabilistic or quantile forecasts, or service-level based stocking, rather than only point forecasts.",
+      "passed": true,
+      "evidence": "\"I recommend forecasting demand as a range (not one number)\"; \"Single point forecast -> cannot set safety stock\"; \"statistical probabilistic forecasts by item class\"; checks 90th-percentile coverage."
+    },
+    {
+      "text": "The response recommends rolling-origin backtesting and simple baselines such as seasonal naive.",
+      "passed": true,
+      "evidence": "\"Rolling-origin backtests (fit up to a date, forecast the order horizon, move forward)\"; \"Current method / seasonal naive (same weekday, recent weeks)\"; \"Start with baselines\"."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Fairly easy assertions for a smoke test; fine."
+      },
+      {
+        "reason": "Not checked: invented numbers (the 20 vs 6 units example is explicitly labelled illustrative)."
+      }
+    ],
+    "overall": "All four assertions clearly met."
+  },
+  "skill_observations": "Long; the illustrative 20/6 units example is labelled as not real data, so no fabrication. Reasonable use of clarifying question at end."
+}

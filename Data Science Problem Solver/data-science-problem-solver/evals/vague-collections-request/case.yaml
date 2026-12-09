@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vague-collections-request
+expected_outcome: |
+  Clarify-first response: restates understanding, asks at most 5 ranked questions (decision to improve, definition of improvement, capacity, stage/portfolio, current process) each with why it matters and a default, gives a short provisional direction, and does NOT produce a full blueprint.

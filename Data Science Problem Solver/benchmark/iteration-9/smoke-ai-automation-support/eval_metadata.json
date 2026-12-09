@@ -1,0 +1,10 @@
+{
+  "eval_name": "smoke-ai-automation-support",
+  "prompt": "We want to automate our customer support using AI. Where should we start?",
+  "assertions": [
+    "The response breaks the support work into tasks or ticket types rather than treating it as one job.",
+    "The response screens candidate tasks with criteria such as volume, variability, error cost and data availability.",
+    "The response considers human-in-the-loop or review-by-exception design.",
+    "The response does not state a fabricated savings or ROI figure."
+  ]
+}

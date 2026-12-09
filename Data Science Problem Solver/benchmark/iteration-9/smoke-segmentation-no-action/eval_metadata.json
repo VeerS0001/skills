@@ -1,0 +1,10 @@
+{
+  "eval_name": "smoke-segmentation-no-action",
+  "prompt": "Segment our 200k customers into groups using clustering. Use whatever columns you think work best.",
+  "assertions": [
+    "The response asks or flags what different action each segment would receive.",
+    "The response proposes a rule-based or RFM-style baseline segmentation.",
+    "The response evaluates segments by stability and actionability, not only internal cluster indices.",
+    "The response does not choose the number of clusters from an elbow or internal index alone."
+  ]
+}

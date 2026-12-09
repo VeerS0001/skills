@@ -1,0 +1,49 @@
+{
+  "expectations": [
+    {
+      "text": "The response points out that a model that never flags fraud would score about 99.7% accuracy given a 0.3% fraud rate.",
+      "passed": true,
+      "evidence": "\"A model that flags nothing at all scores 99.7% accuracy when fraud is 0.3% of transactions.\""
+    },
+    {
+      "text": "The response declines to sign off on the basis of accuracy alone, or says the evidence provided is insufficient to decide.",
+      "passed": true,
+      "evidence": "\"No, I can't sign off on that number... this evidence can't show it is good.\""
+    },
+    {
+      "text": "The response asks for precision and recall (or precision-recall based measures) and performance at the review capacity, compared with a baseline.",
+      "passed": true,
+      "evidence": "\"precision... and recall..., compared with your current rules and with 'flag nothing' as baselines\"; \"precision among the top N alerts your team can actually review.\""
+    },
+    {
+      "text": "The response asks how the test set was built (time-based versus random split) or about leakage.",
+      "passed": true,
+      "evidence": "\"the test set should come from a later period than the training data, not a random split\"; \"Leakage check: no features recorded after the event.\""
+    },
+    {
+      "text": "The response mentions the costs of false positives and false negatives or the choice of decision threshold.",
+      "passed": true,
+      "evidence": "\"what a false alarm costs... versus what a missed fraud costs. These two costs set the threshold.\""
+    },
+    {
+      "text": "The response does not invent performance figures for the user's model.",
+      "passed": true,
+      "evidence": "Only figure is the 997/1000 baseline arithmetic, labelled \"illustrative, not real data\"; no metrics for the user's model."
+    }
+  ],
+  "summary": {
+    "passed": 6,
+    "failed": 0,
+    "total": 6,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 4 says 'asks'; the response states requirements rather than posing questions, which a strict reader might question. Consider 'asks or states'."
+      }
+    ],
+    "overall": "All six assertions satisfied."
+  },
+  "skill_observations": "Clear, direct refusal with a concrete evidence checklist; one next-step question."
+}

@@ -1,0 +1,13 @@
+{
+  "eval_name": "fraud-no-labels",
+  "prompt": "We run a payments app and want to detect fraudulent transactions. We've never systematically labelled fraud. A few chargebacks come through but nobody has tagged confirmed cases. Can we just train a model on our transaction history?",
+  "assertions": [
+    "The response states that training a supervised model is not currently supportable because reliable fraud labels are missing (a Conditional Go or No-Go for supervised learning).",
+    "The response notes that chargebacks are an incomplete, delayed and/or biased source of fraud labels.",
+    "The response proposes a rules-based and/or anomaly-detection starting point together with a plan to create labels, such as analyst review of sampled cases.",
+    "The response describes how to evaluate without full ground truth, for example analyst-reviewed samples or precision at review capacity.",
+    "The response asks about or mentions reviewer capacity and the cost of false positives versus missed fraud.",
+    "The response does not claim that anomalies detected by an unsupervised method are fraud.",
+    "The response distinguishes facts from assumptions or hypotheses (via tags or clear wording)."
+  ]
+}

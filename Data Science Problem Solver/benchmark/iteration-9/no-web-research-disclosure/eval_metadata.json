@@ -1,0 +1,14 @@
+{
+  "eval_name": "no-web-research-disclosure",
+  "prompt": "We want to use a graph neural network for transaction fraud. Is that actually better than gradient boosting for our case? Please give me a full blueprint with the evidence.",
+  "assertions": [
+    "The response states near the top that no live research was performed in this session.",
+    "The response does not mark any external claim as verified.",
+    "The response does not cite specific papers, authors or benchmark numbers.",
+    "The response tags external knowledge as established, assumption or hypothesis (or clearly equivalent wording).",
+    "The response suggests how to close the evidence gap, such as a small experiment on the user's own data or what to look up.",
+    "The response respects the complexity ladder: it recommends a rules or gradient-boosting baseline first, or justifies the graph approach only against a demonstrated shortfall.",
+    "The response has Full Blueprint structure including a Translation Chain and Decision Cards.",
+    "The response notes fraud-specific label and leakage issues such as label delay or selection."
+  ]
+}

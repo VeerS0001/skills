@@ -1,0 +1,10 @@
+{
+  "eval_name": "smoke-process-optimization",
+  "prompt": "Our loan approval process takes 9 days on average and customers complain. Build us an AI model to speed it up.",
+  "assertions": [
+    "The response asks about or recommends mapping the process and finding the bottleneck before choosing a model.",
+    "The response considers non-model fixes such as process redesign, policy changes or capacity.",
+    "The response does not immediately recommend a specific algorithm.",
+    "The response recommends measuring the baseline distribution of cycle time (not only the average) and a way to measure the effect of changes."
+  ]
+}

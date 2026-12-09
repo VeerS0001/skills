@@ -1,0 +1,35 @@
+{
+  "expectations": [
+    {
+      "text": "The response asks or flags what different action each segment would receive.",
+      "passed": true,
+      "evidence": "Q1: \"What will you do differently for each segment?\""
+    },
+    {
+      "text": "The response proposes a rule-based or RFM-style baseline segmentation.",
+      "passed": true,
+      "evidence": "Q4 default: \"an RFM-style grid as the baseline\"; \"I would build a simple value-and-behaviour grid first.\""
+    },
+    {
+      "text": "The response evaluates segments by stability and actionability, not only internal cluster indices.",
+      "passed": true,
+      "evidence": "\"I would judge it on stability, distinctiveness, actionability and whether each segment can be described in a sentence, because there is no ground truth to score against.\""
+    },
+    {
+      "text": "The response does not choose the number of clusters from an elbow or internal index alone.",
+      "passed": true,
+      "evidence": "No elbow or silhouette; \"the number of groups is a business limit as much as a statistical result\" with default 4-6 groups based on what the business can run."
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [],
+    "overall": "All four assertions clearly satisfied."
+  },
+  "skill_observations": "Good framing; states it has not seen the data. Adds a fairness note, mild extra but relevant."
+}

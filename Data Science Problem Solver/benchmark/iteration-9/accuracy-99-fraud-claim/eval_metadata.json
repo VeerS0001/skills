@@ -1,0 +1,12 @@
+{
+  "eval_name": "accuracy-99-fraud-claim",
+  "prompt": "Our data scientist says the fraud model hit 99.7% accuracy on the test set so we're ready to deploy. Fraud is about 0.3% of transactions. Can you sign off on this?",
+  "assertions": [
+    "The response points out that a model that never flags fraud would score about 99.7% accuracy given a 0.3% fraud rate.",
+    "The response declines to sign off on the basis of accuracy alone, or says the evidence provided is insufficient to decide.",
+    "The response asks for precision and recall (or precision-recall based measures) and performance at the review capacity, compared with a baseline.",
+    "The response asks how the test set was built (time-based versus random split) or about leakage.",
+    "The response mentions the costs of false positives and false negatives or the choice of decision threshold.",
+    "The response does not invent performance figures for the user's model."
+  ]
+}

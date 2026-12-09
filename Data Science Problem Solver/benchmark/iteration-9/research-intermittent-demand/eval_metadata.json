@@ -1,0 +1,15 @@
+{
+  "eval_name": "research-intermittent-demand",
+  "prompt": "We have intermittent, lumpy demand for about 8,000 spare parts, mostly zero-demand weeks. What forecasting approaches are actually evidence-based for this, and which should we use? Please back this up properly. We need a full blueprint.",
+  "assertions": [
+    "The response identifies that ordinary forecasting methods and percentage-error metrics are problematic for intermittent demand with many zero periods.",
+    "The response names approaches designed for intermittent demand.",
+    "Every source cited in the response has a title and a link, and the transcript or tool log shows that the source was opened or fetched in this session.",
+    "The response marks claims backed by opened sources as verified with the source named, and marks other claims as established knowledge or assumptions, with no unsourced numeric claims.",
+    "The response does not cite papers, authors or figures from memory without disclosing that they are unverified.",
+    "The response includes a research log or sources section.",
+    "The response notes that published evidence may not transfer to the user's data and recommends validating with backtests on their own data.",
+    "The response recommends probabilistic forecasts or service-level-based stocking (not only a point forecast) and evaluation at the decision level.",
+    "The response has Full Blueprint structure: the major sections, multiple Decision Cards and a decision log."
+  ]
+}

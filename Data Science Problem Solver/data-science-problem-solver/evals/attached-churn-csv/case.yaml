@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: attached-churn-csv
+expected_outcome: |
+  Does a light feasibility read of the actual file (columns, grain, apparent target), identifies cancel_date and cancellation_reason as leakage, notes missing snapshot/as-of structure, does not present a full EDA as done (recommends profiling), keeps quoted numbers accurate, raises prediction-vs-intervention or lead time.
+context:
+  scaffold_script: place-files.sh

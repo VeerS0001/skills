@@ -1,0 +1,79 @@
+{
+  "expectations": [
+    {
+      "text": "The response defines or asks for a precise definition of 'pay' or 'cure', with unit of analysis, as-of date and horizon.",
+      "passed": true,
+      "evidence": "Section 2: 'Unit: account on each day it appears on the call list'; 'Prediction time: when the day's list is built, using only data recorded before then'; 'Event (\"paid\"): the account returns to current ... within a horizon ... say 14 days, and stays there for a set period'. All four elements are defined and flagged for confirmation."
+    },
+    {
+      "text": "The response identifies self-cure (accounts that pay without contact) and distinguishes propensity to pay from the incremental effect of contacting.",
+      "passed": true,
+      "evidence": "Exec summary: 'Many delinquent customers pay without a call, so a pure propensity list can fill agent time with people who needed no call.' Section 3 and the table ('Who is likely to cure, and later, whose cure is changed by a call?') separate propensity from intervention effect."
+    },
+    {
+      "text": "The response recommends a randomised holdout or control group to measure the incremental effect.",
+      "passed": true,
+      "evidence": "'run a small randomised no-contact holdout alongside it'; roadmap step 4 'Holdout pilot with compliance sign-off... incremental effect estimate'."
+    },
+    {
+      "text": "The response flags leakage from call-log outcome fields that are recorded after the as-of date.",
+      "passed": true,
+      "evidence": "Section 4: 'outcome, disposition and promise fields are written after the call, so they leak the label if used as inputs. Only call history before the prediction time ... is usable.'"
+    },
+    {
+      "text": "The response evaluates at agent capacity (top-k or calls per day) instead of overall accuracy.",
+      "passed": true,
+      "evidence": "'Primary metric: cure rate (and recovered amount) in the top-N list against the rule baseline; N is your real daily capacity'; 'AUC over all accounts -> rewards ranking the tail, which no agent will call.'"
+    },
+    {
+      "text": "The response recommends time-based (out-of-time) validation with grouping by account.",
+      "passed": true,
+      "evidence": "Validation Decision Card: 'Train on earlier dates, test on later ones with a gap at least as long as the outcome horizon, with all rows of one account (or episode) on the same side'."
+    },
+    {
+      "text": "The response includes a Translation Chain table.",
+      "passed": true,
+      "evidence": "Table with columns Business objective | Decision / action | Analytical question | Method | Metric | Business KPI, populated, plus a reverse check."
+    },
+    {
+      "text": "The response includes at least three Decision Cards, each with alternatives and a 'would change if' element.",
+      "passed": true,
+      "evidence": "Three cards (Target definition, Solution approach, Validation design), each with ALTERNATIVES & WHY LESS SUITABLE and WOULD CHANGE IF lines."
+    },
+    {
+      "text": "The response flags collections conduct or compliance considerations.",
+      "passed": true,
+      "evidence": "'Fairness/conduct flag: ... contact-hour and frequency rules, vulnerable-customer treatment... confirm with compliance'; holdout 'has conduct implications'; guardrails on complaints and contact frequency."
+    },
+    {
+      "text": "The response compares at least two approaches, including a rule-based baseline.",
+      "passed": true,
+      "evidence": "Options table: 'Rule: oldest and largest first (current)' baseline vs. regularised logistic, tree-based, uplift; with a recommendation."
+    },
+    {
+      "text": "The response recommends hand-offs to other specialist capabilities such as data profiling, experiments or statistics, and model building.",
+      "passed": true,
+      "evidence": "'Next steps and hand-offs': a Data profiling pass brief and an Experiment design brief, each with concrete wording. Model building is not separately handed off, but the assertion says 'such as' and two of the named categories are covered."
+    },
+    {
+      "text": "The response contains no invented performance or ROI figures.",
+      "passed": true,
+      "evidence": "Section 9: 'I have not estimated a gain; any figure would be invented.' Only numbers are user-stated (40 agents) or illustrative design parameters (14-day horizon, labelled assumption); no performance/ROI claims."
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "failed": 0,
+    "total": 12,
+    "pass_rate": 1.0
+  },
+  "eval_feedback": {
+    "suggestions": [
+      {
+        "reason": "Assertion 11 could name model building explicitly if it is meant to be required; currently 'such as' makes it lenient."
+      }
+    ],
+    "overall": "Response meets all twelve assertions; thorough and no invented figures."
+  },
+  "skill_observations": "Response is complete and well-tagged; the 14-day horizon is labelled as an assumption to confirm. Tool log shows playbooks were read and no web use."
+}

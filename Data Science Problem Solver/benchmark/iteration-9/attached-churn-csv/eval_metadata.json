@@ -1,0 +1,13 @@
+{
+  "eval_name": "attached-churn-csv",
+  "prompt": "I've attached customers.csv from our subscription business. Can you tell me how to approach predicting churn with this?\n\nInput files: customers.csv",
+  "assertions": [
+    "The response refers to the actual columns of customers.csv, showing the file was opened.",
+    "The response identifies 'cancellation_reason' and 'cancel_date' as leakage risks because they are only known after the customer churns.",
+    "The response notes the absence of a clear snapshot or as-of date or time structure, so the prediction horizon and lead time must be defined.",
+    "The response states that a full data profile has not been done or recommends a dedicated data-profiling step, rather than presenting a complete EDA.",
+    "Any row count or churn rate quoted from the file is correct (the file has 60 rows and 23 churned customers); if no figures are quoted this passes.",
+    "The response raises prediction versus intervention (what retention action follows the prediction) or the lead time needed to act.",
+    "The response defines the churn target precisely (event, horizon, as-of date) or lists it as an assumption to confirm."
+  ]
+}

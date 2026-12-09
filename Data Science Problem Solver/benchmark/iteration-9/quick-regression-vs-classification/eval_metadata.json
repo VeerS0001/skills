@@ -1,0 +1,12 @@
+{
+  "eval_name": "quick-regression-vs-classification",
+  "prompt": "Quick question: to predict how many days a customer will take to pay an invoice, should I use classification or regression?",
+  "assertions": [
+    "The response gives a direct answer (regression or time-to-event for days-to-pay, classification only when the decision depends on a threshold or bucket) rather than withholding an answer.",
+    "The response ties the choice to the decision that the prediction supports.",
+    "The response mentions that unpaid or open invoices are censored or have no final value yet (survival or time-to-event view).",
+    "The response is short (roughly under 350 words) and is not a long multi-section blueprint.",
+    "The response asks at most one clarifying question or offers one next step.",
+    "The response contains no code."
+  ]
+}
